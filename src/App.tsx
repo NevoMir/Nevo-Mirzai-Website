@@ -6,6 +6,7 @@ import { ThemeProvider } from "@/components/theme-provider";
 import { ScrollToTop } from "@/hooks/scroll-to-top";
 
 const About = loadLazy(() => import("@/pages/about"));
+const Apartment = loadLazy(() => import("@/pages/apartment"));
 const Awards = loadLazy(() => import("@/pages/awards"));
 const Projects = loadLazy(() => import("@/pages/projects"));
 const Outreach = loadLazy(() => import("@/pages/outreach"));
@@ -21,6 +22,7 @@ export default function App() {
                         <Route index element={<About />} />
                         <Route path="projects" element={<Projects />} />
                         <Route path="projects/:slug" element={<Projects />} />
+                        <Route path="apartment" element={<Apartment />} />
                         <Route path="awards" element={<Awards />} />
                         <Route path="outreach" element={<Outreach />} />
                         <Route path="*" element={<NotFound />} />

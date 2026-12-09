@@ -1,0 +1,53 @@
+.listing-map {
+    min-width: 0;
+    margin: 0;
+}
+
+.listing-map__image {
+    display: block;
+    width: 100%;
+    height: auto;
+    overflow: hidden;
+    border-radius: 0.5rem;
+    background: #e9e9df;
+    color: #2a5475;
+}
+
+.listing-map__mit text,
+.listing-map__scale text {
+    font: 650 16px/1.1 system-ui, sans-serif;
+    paint-order: stroke;
+    stroke: #faf9f1;
+    stroke-linejoin: round;
+    stroke-width: 4px;
+    fill: #1e3b54;
+}
+
+.listing-map__scale path {
+    stroke: #1e3b54;
+    stroke-width: 1.5px;
+}
+
+.listing-map__scale text {
+    font-size: 13px;
+}
+
+.listing-map__caption {
+    display: flex;
+    flex-wrap: wrap;
+    column-gap: 0.75rem;
+    justify-content: flex-end;
+    margin: 0.28rem 0 0;
+    font-size: 0.7rem;
+    line-height: 1.35;
+}
+
+.listing-map__approximate {
+    margin-inline-end: auto;
+}
+
+.listing-map__caption a {
+    color: inherit;
+    text-decoration: underline;
+    text-underline-offset: 0.18em;
+}
